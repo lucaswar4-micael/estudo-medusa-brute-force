@@ -1,0 +1,4 @@
+# Identificadores fictícios para ilustrar formato; não são contas reais.
+usuario_teste_01
+usuario_teste_02
+conta_demo
